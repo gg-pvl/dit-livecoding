@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: testProject
+
+print:
+  thread:
+    count: 2
